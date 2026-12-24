@@ -35,3 +35,8 @@
 
 ---
 欢迎提 issue 反馈文档中的错误或过时内容。
+
+## 外链与推广
+
+- [docs/outreach.md](https://github.com/diyichongdi/vpn-help-center/blob/main/docs/outreach.md) - 外链矩阵与社区推广方案
+- [docs/README.md](https://github.com/diyichongdi/vpn-help-center/blob/main/docs/README.md) - 55 篇文档完整结构镜像
